@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "aRkzoJa5nRA=",
+  "dgSpecHash": "SctYDE7Htqc=",
   "success": true,
-  "projectFilePath": "c:\\2DEVAST-A\\PBE\\PBEdia19\\AppTaskAPI\\AppTaskAPI.csproj",
+  "projectFilePath": "C:\\2DEVAST-A\\PBE\\PBEdia19\\AppTaskAPI\\AppTaskAPI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Aluno\\.nuget\\packages\\dapper\\2.1.79\\dapper.2.1.79.nupkg.sha512",
     "C:\\Users\\Aluno\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\8.0.0\\microsoft.aspnetcore.authentication.jwtbearer.8.0.0.nupkg.sha512",

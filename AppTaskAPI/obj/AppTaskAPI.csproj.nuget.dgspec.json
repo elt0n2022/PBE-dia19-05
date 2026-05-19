@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\2DEVAST-A\\PBE\\PBEdia19\\AppTaskAPI\\AppTaskAPI.csproj": {}
+    "C:\\2DEVAST-A\\PBE\\PBEdia19\\AppTaskAPI\\AppTaskAPI.csproj": {}
   },
   "projects": {
-    "c:\\2DEVAST-A\\PBE\\PBEdia19\\AppTaskAPI\\AppTaskAPI.csproj": {
+    "C:\\2DEVAST-A\\PBE\\PBEdia19\\AppTaskAPI\\AppTaskAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\2DEVAST-A\\PBE\\PBEdia19\\AppTaskAPI\\AppTaskAPI.csproj",
+        "projectUniqueName": "C:\\2DEVAST-A\\PBE\\PBEdia19\\AppTaskAPI\\AppTaskAPI.csproj",
         "projectName": "AppTaskAPI",
-        "projectPath": "c:\\2DEVAST-A\\PBE\\PBEdia19\\AppTaskAPI\\AppTaskAPI.csproj",
+        "projectPath": "C:\\2DEVAST-A\\PBE\\PBEdia19\\AppTaskAPI\\AppTaskAPI.csproj",
         "packagesPath": "C:\\Users\\Aluno\\.nuget\\packages\\",
-        "outputPath": "c:\\2DEVAST-A\\PBE\\PBEdia19\\AppTaskAPI\\obj\\",
+        "outputPath": "C:\\2DEVAST-A\\PBE\\PBEdia19\\AppTaskAPI\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Aluno\\AppData\\Roaming\\NuGet\\NuGet.Config"
